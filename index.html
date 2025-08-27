@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Care Link Logistics | Reliable Same‑Day Deliveries in North Carolina</title>
+  <meta name="description" content="Care Link Logistics provides reliable, on‑time courier and last‑mile delivery services across North Carolina. Get a fast quote today." />
+  <meta property="og:title" content="Care Link Logistics" />
+  <meta property="og:description" content="Reliable courier & last‑mile delivery across North Carolina." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #0b1020;        /* deep indigo */
+      --panel: #0f172a;     /* slate 900 */
+      --muted: #94a3b8;     /* slate 400 */
+      --text: #e2e8f0;      /* slate 200 */
+      --brand: #60a5fa;     /* blue 400 */
+      --brand-2: #34d399;   /* emerald 400 */
+      --ring: rgba(96,165,250,.4);
+      --shadow: 0 8px 24px rgba(2,6,23,.35);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: linear-gradient(180deg, var(--bg), #0a0f1e 60%, #0a0f1e); color: var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    header { position: sticky; top: 0; z-index: 50; background: rgba(11,16,32,.75); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(148,163,184,.15); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .3px; }
+    .logo-mark { width: 36px; height: 36px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, var(--brand-2), var(--brand)); display: grid; place-items: center; box-shadow: var(--shadow); }
+    .logo-mark svg { width: 22px; height: 22px; }
+    .nav a { padding: 10px 12px; opacity: .9; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 16px; border-radius: 999px; background: linear-gradient(90deg, var(--brand), var(--brand-2)); color: #061016; font-weight: 700; letter-spacing: .3px; box-shadow: var(--shadow); border: none; cursor: pointer; }
+    .btn.secondary { background: transparent; color: var(--text); border: 1px solid rgba(148,163,184,.25); box-shadow: none; }
+    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px; border: 1px solid rgba(148,163,184,.25); background: rgba(148,163,184,.08); color: var(--muted); font-size: 14px; }
+    .hero { padding: 64px 24px 40px; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 28px; align-items: center; }
+    .card { background: linear-gradient(180deg, rgba(148,163,184,.05), rgba(148,163,184,.03)); border: 1px solid rgba(148,163,184,.18); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .hero h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; margin: 16px 0; }
+    .hero p { font-size: clamp(16px, 2.7vw, 20px); color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+
+    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+    .metric { padding: 14px; border-radius: 12px; border: 1px dashed rgba(148,163,184,.25); text-align: center; }
+    .metric b { display: block; font-size: 20px; }
+
+    section { padding: 64px 24px; }
+    h2 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 16px; }
+    .subtitle { color: var(--muted); margin-bottom: 24px; }
+
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
+    .service { padding: 18px; border-radius: var(--radius); border: 1px solid rgba(148,163,184,.18); background: linear-gradient(180deg, rgba(148,163,184,.05), rgba(148,163,184,.03)); }
+    .service h3 { margin: 8px 0 6px; font-size: 18px; }
+    .service p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .why { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
+    .why .point { padding: 18px; border-radius: var(--radius); border: 1px solid rgba(148,163,184,.18); }
+
+    .area { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
+    .area .tile { padding: 18px; border-radius: var(--radius); border: 1px solid rgba(148,163,184,.18); }
+
+    .contact .panel { display: grid; gap: 16px; grid-template-columns: 1.1fr .9fr; padding: 18px; }
+    .contact .panel > div { padding: 18px; border-radius: var(--radius); border: 1px solid rgba(148,163,184,.18); background: linear-gradient(180deg, rgba(148,163,184,.05), rgba(148,163,184,.03)); }
+
+    footer { padding: 32px 24px 60px; color: var(--muted); border-top: 1px solid rgba(148,163,184,.15); }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr; }
+      .why { grid-template-columns: 1fr; }
+      .area { grid-template-columns: 1fr; }
+      .contact .panel { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .metrics { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Care Link Logistics",
+    "description": "Courier and last‑mile delivery services across North Carolina.",
+    "areaServed": "North Carolina, USA",
+    "url": "https://example.com",
+    "telephone": "+1-910-555-0123",
+    "email": "carelinklogistics@example.com",
+    "openingHours": "Mo-Fr 08:00-18:00",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 12h10" stroke="#061016" stroke-width="2" stroke-linecap="round"/>
+            <path d="M12 6l6 6-6 6" stroke="#061016" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span>Care Link Logistics</span>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#area">Service Area</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="tel:+19105550123" aria-label="Call now">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">Fast • Reliable • Local</span>
+          <h1>Same‑day courier & last‑mile delivery across North Carolina</h1>
+          <p>On‑time pickups, real‑time updates, and friendly service for healthcare, retail, e‑commerce, and small business deliveries.</p>
+          <div class="cta-row">
+            <a class="btn" href="tel:+19105550123">📞 Call for a quick quote</a>
+            <a class="btn secondary" href="mailto:carelinklogistics@example.com?subject=Quote%20Request%20-%20Care%20Link%20Logistics">✉️ Email request</a>
+          </div>
+          <div class="metrics">
+            <div class="metric"><b>NC</b><span>Statewide coverage</span></div>
+            <div class="metric"><b>7 days</b><span>Flexible scheduling</span></div>
+            <div class="metric"><b>On‑time</b><span>Delivery focus</span></div>
+          </div>
+        </div>
+        <div class="card" style="padding:18px;">
+          <h3 style="margin:6px 0 12px">Get a fast quote</h3>
+          <form onsubmit="mailtoSubmit(event)" aria-label="Quote form">
+            <label for="name">Name</label>
+            <input id="name" name="name" required style="width:100%;padding:12px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:#0a1328;color:var(--text);margin:6px 0 10px;outline-color:var(--ring)">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" required style="width:100%;padding:12px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:#0a1328;color:var(--text);margin:6px 0 10px;outline-color:var(--ring)">
+            <label for="details">Pickup & drop‑off details</label>
+            <textarea id="details" name="details" rows="4" placeholder="Pickup city, drop‑off city, timeframe, weight/size" required style="width:100%;padding:12px;border-radius:10px;border:1px solid rgba(148,163,184,.25);background:#0a1328;color:var(--text);margin:6px 0 16px;outline-color:var(--ring)"></textarea>
+            <button class="btn" type="submit">Request by Email</button>
+            <p class="subtitle" style="margin:10px 0 0">This sends your details to our inbox using your email app.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="subtitle">Choose the delivery speed and service that fits your job.</p>
+        <div class="grid">
+          <div class="service">
+            <h3>Same‑Day & On‑Demand</h3>
+            <p>Rapid pickup and direct‑to‑door delivery for urgent shipments.</p>
+          </div>
+          <div class="service">
+            <h3>Scheduled Routes</h3>
+            <p>Daily, weekly, or custom routes for offices, labs, clinics, and retail.</p>
+          </div>
+          <div class="service">
+            <h3>Final‑Mile / E‑commerce</h3>
+            <p>Affordable last‑mile options for parcels and local store deliveries.</p>
+          </div>
+          <div class="service">
+            <h3>Healthcare Courier</h3>
+            <p>Specimen, pharmacy, and medical supply transport with proper handling and chain‑of‑custody procedures.</p>
+          </div>
+          <div class="service">
+            <h3>B2B & Office Logistics</h3>
+            <p>Interoffice mail, documents, and small equipment moves.</p>
+          </div>
+          <div class="service">
+            <h3>Custom Projects</h3>
+            <p>Special requests and white‑glove deliveries—just tell us what you need.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="area">
+      <div class="container">
+        <h2>Service Area</h2>
+        <p class="subtitle">We operate across North Carolina. Common lanes include Raleigh–Durham, Fayetteville, Charlotte, Wilmington, and surrounding communities.</p>
+        <div class="area">
+          <div class="tile">
+            <strong>Primary</strong>
+            <p>Fayetteville • Raleigh • Durham • Chapel Hill • Charlotte • Greensboro</p>
+          </div>
+          <div class="tile">
+            <strong>Also Available</strong>
+            <p>Wilmington • Goldsboro • Rocky Mount • Jacksonville • Lumberton • Wilson</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="container">
+        <h2>Why choose Care Link Logistics?</h2>
+        <div class="why">
+          <div class="point">
+            <strong>On‑time, every time</strong>
+            <p class="subtitle">Transparent ETAs and proactive updates so you’re never guessing.</p>
+          </div>
+          <div class="point">
+            <strong>Friendly, local pros</strong>
+            <p class="subtitle">North Carolina‑based drivers who care about your customers.</p>
+          </div>
+          <div class="point">
+            <strong>Flexible & affordable</strong>
+            <p class="subtitle">Options for urgent, same‑day, and scheduled route work.</p>
+          </div>
+          <div class="point">
+            <strong>Simple booking</strong>
+            <p class="subtitle">Call, email, or use the quick quote form to get started.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="panel card">
+          <div>
+            <p><strong>Phone:</strong> <a href="tel:+19105550123">(910) 555‑0123</a></p>
+            <p><strong>Email:</strong> <a href="mailto:carelinklogistics@example.com">carelinklogistics@example.com</a></p>
+            <p><strong>Hours:</strong> Mon–Fri 8:00 AM – 6:00 PM (after‑hours by request)</p>
+            <p class="subtitle">Prefer a written quote? Use the form above and we’ll respond promptly.</p>
+            <div class="cta-row">
+              <a class="btn" href="tel:+19105550123">Call Now</a>
+              <a class="btn secondary" href="mailto:carelinklogistics@example.com?subject=New%20Delivery%20Request">Email Us</a>
+            </div>
+          </div>
+          <div>
+            <p><strong>Booking tip:</strong> Include pickup & drop‑off addresses, package size/weight, and your ideal timeframe.</p>
+            <p class="subtitle">We’ll confirm the price and ETA right away.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap">
+        <span>© <span id="year"></span> Care Link Logistics • North Carolina</span>
+        <span>Built with ♥ for fast, reliable deliveries</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // auto year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // simple mailto submit (uses the visitor's email app)
+    function mailtoSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const details = document.getElementById('details').value.trim();
+      const subject = encodeURIComponent('Quote Request — ' + name);
+      const body = encodeURIComponent(`From: ${name} (${email})\n\nDetails:\n${details}`);
+      window.location.href = `mailto:carelinklogistics@example.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
